@@ -1,0 +1,2 @@
+:root{color-scheme:light dark}body{margin:0;background:light-dark(#f6f5f2,#171816);color:light-dark(#20221f,#eceae4);font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:56px 20px}h1{font-size:32px;line-height:1.2}h2{font-size:20px;margin-top:32px}a{color:light-dark(#1d6b4f,#7fcfae)}
